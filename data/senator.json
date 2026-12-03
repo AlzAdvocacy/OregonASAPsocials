@@ -1,0 +1,31 @@
+{
+  "_how_to_edit": [
+    "This file says who every post in the library tags. There is one person: Sen. Ron Wyden of Oregon.",
+    "asOf: the date the accounts below were last checked. Update it whenever you change them.",
+    "name, last and title: how he is written out where a platform cannot tag by itself (Sen. Ron Wyden, or Sen. Wyden when a post is short on room).",
+    "role: shown under his name at the top of the page. It is not added to posts. Posts that mention his role say so in their own wording in posts.json.",
+    "x, ig, bsky: the account name without the @ sign. X, Instagram and Bluesky posts carry it as a tag.",
+    "fb: the name of his official Facebook Page (the part after facebook.com/). The Facebook directions point to it.",
+    "li: the full address of his LinkedIn profile, or null when none is on file. The LinkedIn directions point to it when there is one.",
+    "Use null for an account that should not be tagged. His name is then written out as plain text on that platform."
+  ],
+  "asOf": "2026-12-03",
+  "sources": {
+    "x, fb, ig": "The member data in the national AIM Social Post Library, built November 30, 2026 from github.com/unitedstates/congress-legislators and cross-checked against Quorum. Not opened and confirmed on each platform.",
+    "bsky": "A web search on December 3, 2026 that found the handle listed on wyden.senate.gov. The site itself could not be opened from where this was built.",
+    "role": "Senate Finance Committee document dated August 4, 2026, found by web search on December 3, 2026. The Senate ASAP Act, S. 3267, was referred to the Finance Committee (Congress.gov)."
+  },
+  "senator": {
+    "id": "W000779",
+    "name": "Ron Wyden",
+    "last": "Wyden",
+    "title": "Sen.",
+    "state": "Oregon",
+    "role": "Ranking Member, Senate Finance Committee",
+    "x": "RonWyden",
+    "fb": "senatorronwyden",
+    "ig": "ronwyden",
+    "bsky": "wyden.senate.gov",
+    "li": null
+  }
+}
