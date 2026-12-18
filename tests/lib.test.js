@@ -254,9 +254,9 @@ test('every shipped post tags the senator, makes the ask, and fits each platform
       const { text, segments } = renderPost(p, senator, platform);
       assert.ok(!/\{\{|\}\}/.test(text), `${p.id} has no unfilled token on ${platform}`);
       assert.ok(segments.some((s) => s.member), `${p.id} carries the tag on ${platform}`);
-      // The ask: include the ASAP Act in the year-end package.
-      assert.match(text, /includ/i, `${p.id} asks to include it on ${platform}`);
-      assert.match(text, /year-end package/, `${p.id} names the year-end package on ${platform}`);
+      // The ask: help get ASAP across the finish line.
+      assert.match(text, /ASAP across the finish line/, `${p.id} asks to get ASAP across the finish line on ${platform}`);
+      assert.doesNotMatch(text, /year-end|package/i, `${p.id} no longer names the year-end package on ${platform}`);
       assert.match(text, /#ASAPAct/, `${p.id} carries the hashtag on ${platform}`);
       // Nothing written for the national library's House ask is left behind.
       assert.ok(!/representative|Speaker|House leadership|\bRep\.|urge/i.test(text), `${p.id} has no House wording on ${platform}`);

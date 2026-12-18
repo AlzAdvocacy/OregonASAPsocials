@@ -66,12 +66,12 @@ try {
     assert.match(await page.textContent('h1'), /Wyden/);
   });
 
-  await step('every card tags Sen. Wyden and asks for the year-end package', async () => {
+  await step('every card tags Sen. Wyden and asks to get ASAP across the finish line', async () => {
     const cards = await page.locator('.post-card__text').allTextContents();
     assert.equal(cards.length, posts.length);
     for (const text of cards) {
       assert.ok(text.includes(`@${senator.x}`), `tagged: ${text.slice(0, 60)}`);
-      assert.match(text, /year-end package/);
+      assert.match(text, /ASAP across the finish line/);
       assert.doesNotMatch(text, /\{\{|\[your senator\]/);
     }
     const badges = await page.locator('.post-card .alz-badge--neutral').allTextContents();
@@ -198,7 +198,7 @@ try {
         await page.click(`#tab-${platform}`);
         const text = await previewText();
         assert.match(text, /Wyden|wyden/, `${post.id} on ${platform} tags him`);
-        assert.match(text, /year-end package/, `${post.id} on ${platform} makes the ask`);
+        assert.match(text, /ASAP across the finish line/, `${post.id} on ${platform} makes the ask`);
         assert.equal(await page.locator('.preview__meta.is-over').count(), 0, `${post.id} fits ${platform}`);
         assert.ok((await page.locator('.steps .step').count()) >= 3);
       }
@@ -234,7 +234,7 @@ try {
     const fresh = await (await browser.newContext()).newPage();
     await fresh.goto(`${BASE}/#post=or-asap-gap`);
     await fresh.waitForSelector('.steps');
-    assert.match(clean(await fresh.textContent('.preview__text')), new RegExp(`@${senator.x}, as Ranking Member of the Senate Finance Committee, please include the #ASAPAct in the year-end package`));
+    assert.match(clean(await fresh.textContent('.preview__text')), new RegExp(`@${senator.x}, as Ranking Member of the Senate Finance Committee, please help get ASAP across the finish line\\. #ASAPAct`));
     await fresh.context().close();
   });
 

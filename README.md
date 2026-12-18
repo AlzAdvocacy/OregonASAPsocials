@@ -1,8 +1,8 @@
 # Oregon ASAP Act Post Library
 
 A library of ready-to-share social media posts for Alzheimer's Impact Movement
-advocates in Oregon. Every post tags Sen. Ron Wyden and asks him to include the
-ASAP Act in the year-end package. An advocate picks a post and gets
+advocates in Oregon. Every post tags Sen. Ron Wyden and asks him to help get
+ASAP across the finish line. An advocate picks a post and gets
 step-by-step directions for X, Facebook, LinkedIn, Instagram or Bluesky. A
 counter celebrates every share.
 
@@ -17,7 +17,7 @@ are separate, and a change in one does not reach the other.
 | --- | --- | --- |
 | Who is tagged | The advocate's own House member, found by ZIP code | Sen. Ron Wyden, in every post |
 | First step | Enter a ZIP code | None. The advocate goes straight to picking a post |
-| The ask | Changes with the representative: include it, or urge a named House leader to | One ask, made directly: include the ASAP Act in the year-end package |
+| The ask | Changes with the representative: help get ASAP across the finish line, or urge a named House leader to | One ask, made directly: help get ASAP across the finish line |
 | Posts | 21, some shown only for cosponsors or committee members | 14, all shown to everyone |
 | Wording | National | Speaks as an Oregonian, and several posts name his role on the Finance Committee |
 | Bluesky | The member's name, for the advocate to tag by hand | His Bluesky handle is written into the post |
@@ -177,8 +177,8 @@ Edit `data/posts.json`. Each post looks like this:
   "id": "or-winter-ask",
   "category": "Take action",
   "title": "Ask Sen. Wyden to act",
-  "text": "Oregon families are counting on Congress. {{senator}}, please include the #ASAPAct in the year-end package.",
-  "textByPlatform": { "x": "Optional shorter wording for X. {{senator}}, please include the #ASAPAct in the year-end package." },
+  "text": "Oregon families are counting on Congress. {{senator}}, please help get ASAP across the finish line. #ASAPAct",
+  "textByPlatform": { "x": "Optional shorter wording for X. {{senator}}, please help get ASAP across the finish line. #ASAPAct" },
   "image": "assets/posts/or-winter-ask.png",
   "imageAlt": "Short description of the graphic"
 }
@@ -199,7 +199,7 @@ Edit `data/posts.json`. Each post looks like this:
   too long.
 
 `npm test` checks every post in the file: that it tags him on every platform,
-names the year-end package, carries #ASAPAct, fits X and Bluesky, does not open
+asks him to help get ASAP across the finish line, carries #ASAPAct, fits X and Bluesky, does not open
 with the tag, and has no wording left over from the House ask. A new post that
 makes a different ask on purpose will fail that check until the check is
 changed in `tests/lib.test.js`.
@@ -207,8 +207,8 @@ changed in `tests/lib.test.js`.
 ### If Sen. Wyden cosponsors
 
 Add a thank-you post to `data/posts.json`. The national library's wording was:
-"Thank you, {{members}}, for cosponsoring the #ASAPAct. Now let's get it across
-the finish line. Please push to include it in the year-end package." Write
+"Thank you, {{members}}, for cosponsoring the #ASAPAct. Now please help get ASAP
+across the finish line." Write
 `{{senator}}` in place of `{{members}}`. Its graphic,
 `asap-thank-cosponsor.png`, is in the national repository's `assets/posts/`
 folder and was not copied here.
